@@ -1,7 +1,7 @@
 import { ethers } from "ethers";
 import { performance } from "perf_hooks";
 
-const STYLUS_CONTRACT_ADDRESS = "0xa6e41ffd769491a42a6e5ce453259b93983a22ef";
+const STYLUS_CONTRACT_ADDRESS = "0xdb3f4ecb0298238a19ec5afd087c6d9df8041919";
 const RPC_URL = "http://localhost:8547"; // typical for Nitro devnet
 const PRIVATE_KEY = "0xb6b15c8cb491557369f3c7d2c287b053eb229daa9c22138887752191c9520659";
 
